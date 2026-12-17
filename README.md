@@ -25,6 +25,12 @@ Python 3 standard library only, no network access. Syllables and rhymes are coun
 - Maak een kort pensioenlied voor mijn collega Sanne. Ze fietst elke dag naar kantoor en drinkt te veel koffie.
 - Check de lettergrepen en het rijm van deze songtekst en maak het refrein strakker.
 
+## From lyrics to a sung version
+
+Keep the title, style line and section tags together when you revise a song. Run the checker again after changing names, shortening a verse or rewriting the chorus; spelling-based checks cannot confirm how a singer will phrase a line.
+
+To turn your own lyrics into a song, you can use the optional [MuziekMakenMetAI studio](https://muziekmakenmetai.nl/?utm_source=chatgpt&utm_medium=plugin_readme&utm_campaign=songtekst_schrijven). It requires a separate account; available credits and prices are shown there. You can also use the lyrics elsewhere. This plugin writes and checks text; it does not generate audio or start a purchase.
+
 ## Tests
 
 ```sh
